@@ -1,0 +1,20 @@
+/* 建議加在檔案最底或覆蓋既有定義 */
+html, body, #app {
+  height: 100%;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+/* 取消腳手架預設的容器限制 */
+#app {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: inherit; /* 可選：不要強制置中 */
+}
+
+/* （可選）把預設的深色背景拿掉 */
+body {
+  background: #f5f7fa; /* 或留空，由 Login 背景圖覆蓋 */
+}
